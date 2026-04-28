@@ -1,0 +1,1320 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:45bd19a8-0589-4c89-9c10-c9412d5f911a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-04-28T15:52:02Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "sbom-monitor-example-java",
+      "version": "1.0.0",
+      "purl": "pkg:generic/sbom-monitor-example-java@1.0.0",
+      "description": "DEMO ONLY: Maven-heavy SBOM for SBOM monitoring trials (intentionally dated coordinates)."
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "sbom-monitor-example-java",
+      "version": "1.0.0",
+      "purl": "pkg:generic/sbom-monitor-example-java@1.0.0",
+      "description": "DEMO ONLY: Maven-heavy SBOM for SBOM monitoring trials (intentionally dated coordinates).",
+      "properties": [
+        {
+          "name": "demo:intention",
+          "value": "security-monitoring-demo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-log4j-core-2_14_0",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-core",
+      "version": "2.14.0",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-log4j-api-2_14_0",
+      "group": "org.apache.logging.log4j",
+      "name": "log4j-api",
+      "version": "2.14.0",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jackson-databind-2_9_10_1",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.9.10.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jackson-core-2_9_10",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.9.10",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.9.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-commons-beanutils-1_9_2",
+      "group": "commons-beanutils",
+      "name": "commons-beanutils",
+      "version": "1.9.2",
+      "purl": "pkg:maven/commons-beanutils/commons-beanutils@1.9.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-commons-collections-3_2_1",
+      "group": "commons-collections",
+      "name": "commons-collections",
+      "version": "3.2.1",
+      "purl": "pkg:maven/commons-collections/commons-collections@3.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-xstream-1_4_11",
+      "group": "com.thoughtworks.xstream",
+      "name": "xstream",
+      "version": "1.4.11",
+      "purl": "pkg:maven/com.thoughtworks.xstream/xstream@1.4.11",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-struts2-core-2_3_20",
+      "group": "org.apache.struts",
+      "name": "struts2-core",
+      "version": "2.3.20",
+      "purl": "pkg:maven/org.apache.struts/struts2-core@2.3.20",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-tomcat-embed-core-9_0_37",
+      "group": "org.apache.tomcat.embed",
+      "name": "tomcat-embed-core",
+      "version": "9.0.37",
+      "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.37",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-core-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-core@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-beans-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-beans@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-webmvc-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-webmvc",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-webmvc@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-hibernate-core-5_4_24_Final",
+      "group": "org.hibernate",
+      "name": "hibernate-core",
+      "version": "5.4.24.Final",
+      "purl": "pkg:maven/org.hibernate/hibernate-core@5.4.24.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-netty-handler-4_1_44_Final",
+      "group": "io.netty",
+      "name": "netty-handler",
+      "version": "4.1.44.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.1.44.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-netty-codec-http-4_1_42_Final",
+      "group": "io.netty",
+      "name": "netty-codec-http",
+      "version": "4.1.42.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-http@4.1.42.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-elasticsearch-6_8_0",
+      "group": "org.elasticsearch",
+      "name": "elasticsearch",
+      "version": "6.8.0",
+      "purl": "pkg:maven/org.elasticsearch/elasticsearch@6.8.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jetty-server-9_4_36_v20210114",
+      "group": "org.eclipse.jetty",
+      "name": "jetty-server",
+      "version": "9.4.36.v20210114",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-server@9.4.36.v20210114",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-vertx-core-3_9_3",
+      "group": "io.vertx",
+      "name": "vertx-core",
+      "version": "3.9.3",
+      "purl": "pkg:maven/io.vertx/vertx-core@3.9.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-okhttp-3_9_0",
+      "group": "com.squareup.okhttp3",
+      "name": "okhttp",
+      "version": "3.9.0",
+      "purl": "pkg:maven/com.squareup.okhttp3/okhttp@3.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-groovy-all-2_4_12",
+      "group": "org.codehaus.groovy",
+      "name": "groovy-all",
+      "version": "2.4.12",
+      "purl": "pkg:maven/org.codehaus.groovy/groovy-all@2.4.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-snakeyaml-1_26",
+      "group": "org.yaml",
+      "name": "snakeyaml",
+      "version": "1.26",
+      "purl": "pkg:maven/org.yaml/snakeyaml@1.26",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-postgresql-42_2_5",
+      "group": "org.postgresql",
+      "name": "postgresql",
+      "version": "42.2.5",
+      "purl": "pkg:maven/org.postgresql/postgresql@42.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-mysql-connector-java-8_0_19",
+      "group": "mysql",
+      "name": "mysql-connector-java",
+      "version": "8.0.19",
+      "purl": "pkg:maven/mysql/mysql-connector-java@8.0.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-bcprov-jdk15on-1_66",
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk15on",
+      "version": "1.66",
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk15on@1.66",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-poi-4_1_1",
+      "group": "org.apache.poi",
+      "name": "poi",
+      "version": "4.1.1",
+      "purl": "pkg:maven/org.apache.poi/poi@4.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-kafka-clients-2_0_0",
+      "group": "org.apache.kafka",
+      "name": "kafka-clients",
+      "version": "2.0.0",
+      "purl": "pkg:maven/org.apache.kafka/kafka-clients@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-zookeeper-3_4_14",
+      "group": "org.apache.zookeeper",
+      "name": "zookeeper",
+      "version": "3.4.14",
+      "purl": "pkg:maven/org.apache.zookeeper/zookeeper@3.4.14",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-hadoop-common-3_2_0",
+      "group": "org.apache.hadoop",
+      "name": "hadoop-common",
+      "version": "3.2.0",
+      "purl": "pkg:maven/org.apache.hadoop/hadoop-common@3.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spark-core_2_12-2_4_0",
+      "group": "org.apache.spark",
+      "name": "spark-core_2.12",
+      "version": "2.4.0",
+      "purl": "pkg:maven/org.apache.spark/spark-core_2.12@2.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-security-core-5_3_0_RELEASE",
+      "group": "org.springframework.security",
+      "name": "spring-security-core",
+      "version": "5.3.0.RELEASE",
+      "purl": "pkg:maven/org.springframework.security/spring-security-core@5.3.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-boot-starter-web-2_3_0_RELEASE",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-starter-web",
+      "version": "2.3.0.RELEASE",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-web@2.3.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-solr-core-8_6_0",
+      "group": "org.apache.solr",
+      "name": "solr-core",
+      "version": "8.6.0",
+      "purl": "pkg:maven/org.apache.solr/solr-core@8.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-httpclient-4_5_2",
+      "group": "org.apache.httpcomponents",
+      "name": "httpclient",
+      "version": "4.5.2",
+      "purl": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-commons-compress-1_19",
+      "group": "org.apache.commons",
+      "name": "commons-compress",
+      "version": "1.19",
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-commons-text-1_8",
+      "group": "org.apache.commons",
+      "name": "commons-text",
+      "version": "1.8",
+      "purl": "pkg:maven/org.apache.commons/commons-text@1.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-guava-27_0-jre",
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "27.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@27.0-jre",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-netty-3_2_10_Final",
+      "group": "org.jboss.netty",
+      "name": "netty",
+      "version": "3.2.10.Final",
+      "purl": "pkg:maven/org.jboss.netty/netty@3.2.10.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-web-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-web",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-web@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-expression-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-expression@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-context-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-context",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-context@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-spring-aop-5_2_0_RELEASE",
+      "group": "org.springframework",
+      "name": "spring-aop",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-aop@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-aspectjweaver-1_9_5",
+      "group": "org.aspectj",
+      "name": "aspectjweaver",
+      "version": "1.9.5",
+      "purl": "pkg:maven/org.aspectj/aspectjweaver@1.9.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-slf4j-api-1_7_25",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.25",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.25",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-logback-classic-1_2_3",
+      "group": "ch.qos.logback",
+      "name": "logback-classic",
+      "version": "1.2.3",
+      "purl": "pkg:maven/ch.qos.logback/logback-classic@1.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jetty-http-9_4_36_v20210114",
+      "group": "org.eclipse.jetty",
+      "name": "jetty-http",
+      "version": "9.4.36.v20210114",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.36.v20210114",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jetty-io-9_4_36_v20210114",
+      "group": "org.eclipse.jetty",
+      "name": "jetty-io",
+      "version": "9.4.36.v20210114",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-io@9.4.36.v20210114",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jetty-util-9_4_36_v20210114",
+      "group": "org.eclipse.jetty",
+      "name": "jetty-util",
+      "version": "9.4.36.v20210114",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-util@9.4.36.v20210114",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-tika-core-1_24",
+      "group": "org.apache.tika",
+      "name": "tika-core",
+      "version": "1.24",
+      "purl": "pkg:maven/org.apache.tika/tika-core@1.24",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-velocity-1_7",
+      "group": "org.apache.velocity",
+      "name": "velocity",
+      "version": "1.7",
+      "purl": "pkg:maven/org.apache.velocity/velocity@1.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-freemarker-2_3_29",
+      "group": "org.freemarker",
+      "name": "freemarker",
+      "version": "2.3.29",
+      "purl": "pkg:maven/org.freemarker/freemarker@2.3.29",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-thymeleaf-3_0_11_RELEASE",
+      "group": "org.thymeleaf",
+      "name": "thymeleaf",
+      "version": "3.0.11.RELEASE",
+      "purl": "pkg:maven/org.thymeleaf/thymeleaf@3.0.11.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-hazelcast-4_0_2",
+      "group": "com.hazelcast",
+      "name": "hazelcast",
+      "version": "4.0.2",
+      "purl": "pkg:maven/com.hazelcast/hazelcast@4.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jedis-3_3_0",
+      "group": "redis.clients",
+      "name": "jedis",
+      "version": "3.3.0",
+      "purl": "pkg:maven/redis.clients/jedis@3.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-lettuce-core-5_3_0_RELEASE",
+      "group": "io.lettuce",
+      "name": "lettuce-core",
+      "version": "5.3.0.RELEASE",
+      "purl": "pkg:maven/io.lettuce/lettuce-core@5.3.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-mongodb-driver-sync-4_0_5",
+      "group": "org.mongodb",
+      "name": "mongodb-driver-sync",
+      "version": "4.0.5",
+      "purl": "pkg:maven/org.mongodb/mongodb-driver-sync@4.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-amqp-client-5_9_0",
+      "group": "com.rabbitmq",
+      "name": "amqp-client",
+      "version": "5.9.0",
+      "purl": "pkg:maven/com.rabbitmq/amqp-client@5.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-activemq-client-5_15_12",
+      "group": "org.apache.activemq",
+      "name": "activemq-client",
+      "version": "5.15.12",
+      "purl": "pkg:maven/org.apache.activemq/activemq-client@5.15.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-camel-core-3_4_0",
+      "group": "org.apache.camel",
+      "name": "camel-core",
+      "version": "3.4.0",
+      "purl": "pkg:maven/org.apache.camel/camel-core@3.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-cxf-core-3_3_6",
+      "group": "org.apache.cxf",
+      "name": "cxf-core",
+      "version": "3.3.6",
+      "purl": "pkg:maven/org.apache.cxf/cxf-core@3.3.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-shiro-core-1_5_3",
+      "group": "org.apache.shiro",
+      "name": "shiro-core",
+      "version": "1.5.3",
+      "purl": "pkg:maven/org.apache.shiro/shiro-core@1.5.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-keycloak-core-10_0_2",
+      "group": "org.keycloak",
+      "name": "keycloak-core",
+      "version": "10.0.2",
+      "purl": "pkg:maven/org.keycloak/keycloak-core@10.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-wildfly-server-20_0_0_Final",
+      "group": "org.wildfly",
+      "name": "wildfly-server",
+      "version": "20.0.0.Final",
+      "purl": "pkg:maven/org.wildfly/wildfly-server@20.0.0.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-resteasy-jaxrs-4_5_3_Final",
+      "group": "org.jboss.resteasy",
+      "name": "resteasy-jaxrs",
+      "version": "4.5.3.Final",
+      "purl": "pkg:maven/org.jboss.resteasy/resteasy-jaxrs@4.5.3.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jersey-server-2_30_1",
+      "group": "org.glassfish.jersey.core",
+      "name": "jersey-server",
+      "version": "2.30.1",
+      "purl": "pkg:maven/org.glassfish.jersey.core/jersey-server@2.30.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jersey-server-1_19_4",
+      "group": "com.sun.jersey",
+      "name": "jersey-server",
+      "version": "1.19.4",
+      "purl": "pkg:maven/com.sun.jersey/jersey-server@1.19.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-cxf-rt-frontend-jaxws-3_3_6",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-frontend-jaxws",
+      "version": "3.3.6",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxws@3.3.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-axis2-kernel-1_7_9",
+      "group": "org.apache.axis2",
+      "name": "axis2-kernel",
+      "version": "1.7.9",
+      "purl": "pkg:maven/org.apache.axis2/axis2-kernel@1.7.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-axiom-impl-1_2_21",
+      "group": "org.apache.ws.commons.axiom",
+      "name": "axiom-impl",
+      "version": "1.2.21",
+      "purl": "pkg:maven/org.apache.ws.commons.axiom/axiom-impl@1.2.21",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-woodstox-core-asl-4_4_1",
+      "group": "org.codehaus.woodstox",
+      "name": "woodstox-core-asl",
+      "version": "4.4.1",
+      "purl": "pkg:maven/org.codehaus.woodstox/woodstox-core-asl@4.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-woodstox-core-5_0_3",
+      "group": "com.fasterxml.woodstox",
+      "name": "woodstox-core",
+      "version": "5.0.3",
+      "purl": "pkg:maven/com.fasterxml.woodstox/woodstox-core@5.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-dom4j-2_1_1",
+      "group": "org.dom4j",
+      "name": "dom4j",
+      "version": "2.1.1",
+      "purl": "pkg:maven/org.dom4j/dom4j@2.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-jdom-1_1_3",
+      "group": "org.jdom",
+      "name": "jdom",
+      "version": "1.1.3",
+      "purl": "pkg:maven/org.jdom/jdom@1.1.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-xalan-2_7_2",
+      "group": "xalan",
+      "name": "xalan",
+      "version": "2.7.2",
+      "purl": "pkg:maven/xalan/xalan@2.7.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-xercesImpl-2_12_0",
+      "group": "xerces",
+      "name": "xercesImpl",
+      "version": "2.12.0",
+      "purl": "pkg:maven/xerces/xercesImpl@2.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-batik-dom-1_13",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-dom",
+      "version": "1.13",
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.13",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-pdfbox-2_0_19",
+      "group": "org.apache.pdfbox",
+      "name": "pdfbox",
+      "version": "2.0.19",
+      "purl": "pkg:maven/org.apache.pdfbox/pdfbox@2.0.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-itextpdf-5_5_13",
+      "group": "com.itextpdf",
+      "name": "itextpdf",
+      "version": "5.5.13",
+      "purl": "pkg:maven/com.itextpdf/itextpdf@5.5.13",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-lucene-core-8_5_2",
+      "group": "org.apache.lucene",
+      "name": "lucene-core",
+      "version": "8.5.2",
+      "purl": "pkg:maven/org.apache.lucene/lucene-core@8.5.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-maven-core-3_6_3",
+      "group": "org.apache.maven",
+      "name": "maven-core",
+      "version": "3.6.3",
+      "purl": "pkg:maven/org.apache.maven/maven-core@3.6.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mvn-gradle-core-6_5",
+      "group": "org.gradle",
+      "name": "gradle-core",
+      "version": "6.5",
+      "purl": "pkg:maven/org.gradle/gradle-core@6.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "mvn-log4j-core-2_14_0",
+        "mvn-log4j-api-2_14_0",
+        "mvn-jackson-databind-2_9_10_1",
+        "mvn-jackson-core-2_9_10",
+        "mvn-commons-beanutils-1_9_2",
+        "mvn-commons-collections-3_2_1",
+        "mvn-xstream-1_4_11",
+        "mvn-struts2-core-2_3_20",
+        "mvn-tomcat-embed-core-9_0_37",
+        "mvn-spring-core-5_2_0_RELEASE",
+        "mvn-spring-beans-5_2_0_RELEASE",
+        "mvn-spring-webmvc-5_2_0_RELEASE",
+        "mvn-hibernate-core-5_4_24_Final",
+        "mvn-netty-handler-4_1_44_Final",
+        "mvn-netty-codec-http-4_1_42_Final",
+        "mvn-elasticsearch-6_8_0",
+        "mvn-jetty-server-9_4_36_v20210114",
+        "mvn-vertx-core-3_9_3",
+        "mvn-okhttp-3_9_0",
+        "mvn-groovy-all-2_4_12",
+        "mvn-snakeyaml-1_26",
+        "mvn-postgresql-42_2_5",
+        "mvn-mysql-connector-java-8_0_19",
+        "mvn-bcprov-jdk15on-1_66",
+        "mvn-poi-4_1_1",
+        "mvn-kafka-clients-2_0_0",
+        "mvn-zookeeper-3_4_14",
+        "mvn-hadoop-common-3_2_0",
+        "mvn-spark-core_2_12-2_4_0",
+        "mvn-spring-security-core-5_3_0_RELEASE",
+        "mvn-spring-boot-starter-web-2_3_0_RELEASE",
+        "mvn-solr-core-8_6_0",
+        "mvn-httpclient-4_5_2",
+        "mvn-commons-compress-1_19",
+        "mvn-commons-text-1_8",
+        "mvn-guava-27_0-jre",
+        "mvn-netty-3_2_10_Final",
+        "mvn-spring-web-5_2_0_RELEASE",
+        "mvn-spring-expression-5_2_0_RELEASE",
+        "mvn-spring-context-5_2_0_RELEASE",
+        "mvn-spring-aop-5_2_0_RELEASE",
+        "mvn-aspectjweaver-1_9_5",
+        "mvn-slf4j-api-1_7_25",
+        "mvn-logback-classic-1_2_3",
+        "mvn-jetty-http-9_4_36_v20210114",
+        "mvn-jetty-io-9_4_36_v20210114",
+        "mvn-jetty-util-9_4_36_v20210114",
+        "mvn-tika-core-1_24",
+        "mvn-velocity-1_7",
+        "mvn-freemarker-2_3_29",
+        "mvn-thymeleaf-3_0_11_RELEASE",
+        "mvn-hazelcast-4_0_2",
+        "mvn-jedis-3_3_0",
+        "mvn-lettuce-core-5_3_0_RELEASE",
+        "mvn-mongodb-driver-sync-4_0_5",
+        "mvn-amqp-client-5_9_0",
+        "mvn-activemq-client-5_15_12",
+        "mvn-camel-core-3_4_0",
+        "mvn-cxf-core-3_3_6",
+        "mvn-shiro-core-1_5_3",
+        "mvn-keycloak-core-10_0_2",
+        "mvn-wildfly-server-20_0_0_Final",
+        "mvn-resteasy-jaxrs-4_5_3_Final",
+        "mvn-jersey-server-2_30_1",
+        "mvn-jersey-server-1_19_4",
+        "mvn-cxf-rt-frontend-jaxws-3_3_6",
+        "mvn-axis2-kernel-1_7_9",
+        "mvn-axiom-impl-1_2_21",
+        "mvn-woodstox-core-asl-4_4_1",
+        "mvn-woodstox-core-5_0_3",
+        "mvn-dom4j-2_1_1",
+        "mvn-jdom-1_1_3",
+        "mvn-xalan-2_7_2",
+        "mvn-xercesImpl-2_12_0",
+        "mvn-batik-dom-1_13",
+        "mvn-pdfbox-2_0_19",
+        "mvn-itextpdf-5_5_13",
+        "mvn-lucene-core-8_5_2",
+        "mvn-maven-core-3_6_3",
+        "mvn-gradle-core-6_5"
+      ]
+    }
+  ]
+}

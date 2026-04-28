@@ -1,0 +1,505 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:37fb8935-7802-4eb6-8bfc-d140e757d5e1",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-04-28T15:52:02Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "sbom-monitor-example-mixed",
+      "version": "1.0.0",
+      "purl": "pkg:generic/sbom-monitor-example-mixed@1.0.0",
+      "description": "DEMO ONLY: multi-ecosystem SBOM (npm, PyPI, Go modules, Maven) for monitoring trials."
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "sbom-monitor-example-mixed",
+      "version": "1.0.0",
+      "purl": "pkg:generic/sbom-monitor-example-mixed@1.0.0",
+      "description": "DEMO ONLY: multi-ecosystem SBOM (npm, PyPI, Go modules, Maven) for monitoring trials.",
+      "properties": [
+        {
+          "name": "demo:intention",
+          "value": "security-monitoring-demo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-lodash-4_17_20",
+      "name": "lodash",
+      "version": "4.17.20",
+      "purl": "pkg:npm/lodash@4.17.20",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-axios-0_21_0",
+      "name": "axios",
+      "version": "0.21.0",
+      "purl": "pkg:npm/axios@0.21.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-minimist-1_2_0",
+      "name": "minimist",
+      "version": "1.2.0",
+      "purl": "pkg:npm/minimist@1.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-django-2_2_13",
+      "name": "django",
+      "version": "2.2.13",
+      "purl": "pkg:pypi/django@2.2.13",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-requests-2_19_1",
+      "name": "requests",
+      "version": "2.19.1",
+      "purl": "pkg:pypi/requests@2.19.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-urllib3-1_24_3",
+      "name": "urllib3",
+      "version": "1.24.3",
+      "purl": "pkg:pypi/urllib3@1.24.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-pillow-6_2_0",
+      "name": "pillow",
+      "version": "6.2.0",
+      "purl": "pkg:pypi/pillow@6.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "HPND"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-pyyaml-5_1",
+      "name": "pyyaml",
+      "version": "5.1",
+      "purl": "pkg:pypi/pyyaml@5.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-cryptography-2_9",
+      "name": "cryptography",
+      "version": "2.9",
+      "purl": "pkg:pypi/cryptography@2.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-flask-1_0_2",
+      "name": "flask",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/flask@1.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-jinja2-2_10",
+      "name": "jinja2",
+      "version": "2.10",
+      "purl": "pkg:pypi/jinja2@2.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-werkzeug-0_15_0",
+      "name": "werkzeug",
+      "version": "0.15.0",
+      "purl": "pkg:pypi/werkzeug@0.15.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-gin-1_3_0",
+      "name": "gin",
+      "version": "1.3.0",
+      "purl": "pkg:golang/github.com/gin-gonic/gin@v1.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-crypto-v0_0_0-20190308221718-c2843e01d9a2",
+      "name": "crypto",
+      "version": "v0.0.0-20190308221718-c2843e01d9a2",
+      "purl": "pkg:golang/golang.org/x/crypto@v0.0.0-20190308221718-c2843e01d9a2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-net-v0_0_0-20190620200207-dfb1b223d70e",
+      "name": "net",
+      "version": "v0.0.0-20190620200207-dfb1b223d70e",
+      "purl": "pkg:golang/golang.org/x/net@v0.0.0-20190620200207-dfb1b223d70e",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-text-v0_3_0",
+      "name": "text",
+      "version": "v0.3.0",
+      "purl": "pkg:golang/golang.org/x/text@v0.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-protobuf-v1_3_2",
+      "name": "protobuf",
+      "version": "v1.3.2",
+      "purl": "pkg:golang/github.com/golang/protobuf@v1.3.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-grpc-go-v1_29_0",
+      "name": "grpc-go",
+      "version": "v1.29.0",
+      "purl": "pkg:golang/google.golang.org/grpc@v1.29.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-jwt-go-v3_2_0",
+      "name": "jwt-go",
+      "version": "v3.2.0",
+      "purl": "pkg:golang/github.com/dgrijalva/jwt-go@v3.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-log4j-core-2_14_0",
+      "name": "log4j-core",
+      "version": "2.14.0",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-jackson-databind-2_9_10_1",
+      "name": "jackson-databind",
+      "version": "2.9.10.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-spring-web-5_2_0_RELEASE",
+      "name": "spring-web",
+      "version": "5.2.0.RELEASE",
+      "purl": "pkg:maven/org.springframework/spring-web@5.2.0.RELEASE",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-tomcat-embed-core-9_0_37",
+      "name": "tomcat-embed-core",
+      "version": "9.0.37",
+      "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@9.0.37",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-netty-handler-4_1_44_Final",
+      "name": "netty-handler",
+      "version": "4.1.44.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.1.44.Final",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-postgresql-42_2_5",
+      "name": "postgresql",
+      "version": "42.2.5",
+      "purl": "pkg:maven/org.postgresql/postgresql@42.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-mysql-connector-java-8_0_19",
+      "name": "mysql-connector-java",
+      "version": "8.0.19",
+      "purl": "pkg:maven/mysql/mysql-connector-java@8.0.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-snakeyaml-1_26",
+      "name": "snakeyaml",
+      "version": "1.26",
+      "purl": "pkg:maven/org.yaml/snakeyaml@1.26",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-commons-text-1_8",
+      "name": "commons-text",
+      "version": "1.8",
+      "purl": "pkg:maven/org.apache.commons/commons-text@1.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-handlebars-4_0_5",
+      "name": "handlebars",
+      "version": "4.0.5",
+      "purl": "pkg:npm/handlebars@4.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-xml2js-0_4_19",
+      "name": "xml2js",
+      "version": "0.4.19",
+      "purl": "pkg:npm/xml2js@0.4.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mix-protobufjs-6_10_0",
+      "name": "protobufjs",
+      "version": "6.10.0",
+      "purl": "pkg:npm/protobufjs@6.10.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "mix-lodash-4_17_20",
+        "mix-axios-0_21_0",
+        "mix-minimist-1_2_0",
+        "mix-django-2_2_13",
+        "mix-requests-2_19_1",
+        "mix-urllib3-1_24_3",
+        "mix-pillow-6_2_0",
+        "mix-pyyaml-5_1",
+        "mix-cryptography-2_9",
+        "mix-flask-1_0_2",
+        "mix-jinja2-2_10",
+        "mix-werkzeug-0_15_0",
+        "mix-gin-1_3_0",
+        "mix-crypto-v0_0_0-20190308221718-c2843e01d9a2",
+        "mix-net-v0_0_0-20190620200207-dfb1b223d70e",
+        "mix-text-v0_3_0",
+        "mix-protobuf-v1_3_2",
+        "mix-grpc-go-v1_29_0",
+        "mix-jwt-go-v3_2_0",
+        "mix-log4j-core-2_14_0",
+        "mix-jackson-databind-2_9_10_1",
+        "mix-spring-web-5_2_0_RELEASE",
+        "mix-tomcat-embed-core-9_0_37",
+        "mix-netty-handler-4_1_44_Final",
+        "mix-postgresql-42_2_5",
+        "mix-mysql-connector-java-8_0_19",
+        "mix-snakeyaml-1_26",
+        "mix-commons-text-1_8",
+        "mix-handlebars-4_0_5",
+        "mix-xml2js-0_4_19",
+        "mix-protobufjs-6_10_0"
+      ]
+    }
+  ]
+}

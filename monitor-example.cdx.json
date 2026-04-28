@@ -1,0 +1,3725 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:01218d21-b4f0-46c7-b47c-eaf3916dc27c",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-04-24T20:01:38Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "sbom-monitor-example",
+      "version": "1.0.0",
+      "purl": "pkg:generic/sbom-monitor-example@1.0.0",
+      "description": "DEMO ONLY: intentionally outdated dependencies to showcase SBOM threat monitoring.",
+      "properties": [
+        {
+          "name": "demo:intention",
+          "value": "security-monitoring-demo"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "sbom-monitor-example",
+      "version": "1.0.0",
+      "purl": "pkg:generic/sbom-monitor-example@1.0.0",
+      "description": "DEMO ONLY: synthetic SBOM with intentionally outdated coordinates for SBOM monitoring pilots. Do not deploy.",
+      "properties": [
+        {
+          "name": "demo:intention",
+          "value": "security-monitoring-demo"
+        },
+        {
+          "name": "demo:warning",
+          "value": "Historically vulnerable versions for tool evaluation only."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-4_17_20",
+      "name": "lodash",
+      "version": "4.17.20",
+      "purl": "pkg:npm/lodash@4.17.20",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "minimist-0_0_8",
+      "name": "minimist",
+      "version": "0.0.8",
+      "purl": "pkg:npm/minimist@0.0.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "minimist-1_2_0",
+      "name": "minimist",
+      "version": "1.2.0",
+      "purl": "pkg:npm/minimist@1.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "axios-0_21_0",
+      "name": "axios",
+      "version": "0.21.0",
+      "purl": "pkg:npm/axios@0.21.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "axios-0_19_2",
+      "name": "axios",
+      "version": "0.19.2",
+      "purl": "pkg:npm/axios@0.19.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "handlebars-4_0_5",
+      "name": "handlebars",
+      "version": "4.0.5",
+      "purl": "pkg:npm/handlebars@4.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "serialize-javascript-1_4_0",
+      "name": "serialize-javascript",
+      "version": "1.4.0",
+      "purl": "pkg:npm/serialize-javascript@1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "xml2js-0_4_19",
+      "name": "xml2js",
+      "version": "0.4.19",
+      "purl": "pkg:npm/xml2js@0.4.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ua-parser-js-0_7_28",
+      "name": "ua-parser-js",
+      "version": "0.7.28",
+      "purl": "pkg:npm/ua-parser-js@0.7.28",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node-forge-0_9_1",
+      "name": "node-forge",
+      "version": "0.9.1",
+      "purl": "pkg:npm/node-forge@0.9.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "protobufjs-6_10_0",
+      "name": "protobufjs",
+      "version": "6.10.0",
+      "purl": "pkg:npm/protobufjs@6.10.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tar-4_4_2",
+      "name": "tar",
+      "version": "4.4.2",
+      "purl": "pkg:npm/tar@4.4.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "glob-parent-5_1_1",
+      "name": "glob-parent",
+      "version": "5.1.1",
+      "purl": "pkg:npm/glob-parent@5.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "json5-2_0_0",
+      "name": "json5",
+      "version": "2.0.0",
+      "purl": "pkg:npm/json5@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ini-1_3_5",
+      "name": "ini",
+      "version": "1.3.5",
+      "purl": "pkg:npm/ini@1.3.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "yargs-parser-13_1_1",
+      "name": "yargs-parser",
+      "version": "13.1.1",
+      "purl": "pkg:npm/yargs-parser@13.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "dot-prop-4_2_0",
+      "name": "dot-prop",
+      "version": "4.2.0",
+      "purl": "pkg:npm/dot-prop@4.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "shelljs-0_8_3",
+      "name": "shelljs",
+      "version": "0.8.3",
+      "purl": "pkg:npm/shelljs@0.8.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "async-2_6_3",
+      "name": "async",
+      "version": "2.6.3",
+      "purl": "pkg:npm/async@2.6.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "underscore-1_12_0",
+      "name": "underscore",
+      "version": "1.12.0",
+      "purl": "pkg:npm/underscore@1.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jquery-1_12_4",
+      "name": "jquery",
+      "version": "1.12.4",
+      "purl": "pkg:npm/jquery@1.12.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jquery-3_4_0",
+      "name": "jquery",
+      "version": "3.4.0",
+      "purl": "pkg:npm/jquery@3.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "angular-1_5_11",
+      "name": "angular",
+      "version": "1.5.11",
+      "purl": "pkg:npm/angular@1.5.11",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "follow-redirects-1_13_3",
+      "name": "follow-redirects",
+      "version": "1.13.3",
+      "purl": "pkg:npm/follow-redirects@1.13.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "got-9_6_0",
+      "name": "got",
+      "version": "9.6.0",
+      "purl": "pkg:npm/got@9.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "vm2-3_9_3",
+      "name": "vm2",
+      "version": "3.9.3",
+      "purl": "pkg:npm/vm2@3.9.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mongoose-5_13_8",
+      "name": "mongoose",
+      "version": "5.13.8",
+      "purl": "pkg:npm/mongoose@5.13.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "multer-1_4_2",
+      "name": "multer",
+      "version": "1.4.2",
+      "purl": "pkg:npm/multer@1.4.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "express-4_17_1",
+      "name": "express",
+      "version": "4.17.1",
+      "purl": "pkg:npm/express@4.17.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "debug-2_6_8",
+      "name": "debug",
+      "version": "2.6.8",
+      "purl": "pkg:npm/debug@2.6.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "hoek-4_2_0",
+      "name": "hoek",
+      "version": "4.2.0",
+      "purl": "pkg:npm/hoek@4.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "hawk-6_0_2",
+      "name": "hawk",
+      "version": "6.0.2",
+      "purl": "pkg:npm/hawk@6.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "request-2_81_0",
+      "name": "request",
+      "version": "2.81.0",
+      "purl": "pkg:npm/request@2.81.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "event-stream-3_3_5",
+      "name": "event-stream",
+      "version": "3.3.5",
+      "purl": "pkg:npm/event-stream@3.3.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pac-resolver-4_2_0",
+      "name": "pac-resolver",
+      "version": "4.2.0",
+      "purl": "pkg:npm/pac-resolver@4.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ip-1_1_5",
+      "name": "ip",
+      "version": "1.1.5",
+      "purl": "pkg:npm/ip@1.1.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "netmask-2_0_0",
+      "name": "netmask",
+      "version": "2.0.0",
+      "purl": "pkg:npm/netmask@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "postcss-7_0_35",
+      "name": "postcss",
+      "version": "7.0.35",
+      "purl": "pkg:npm/postcss@7.0.35",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nth-check-1_0_2",
+      "name": "nth-check",
+      "version": "1.0.2",
+      "purl": "pkg:npm/nth-check@1.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ansi-regex-5_0_0",
+      "name": "ansi-regex",
+      "version": "5.0.0",
+      "purl": "pkg:npm/ansi-regex@5.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ssri-6_0_1",
+      "name": "ssri",
+      "version": "6.0.1",
+      "purl": "pkg:npm/ssri@6.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "y18n-4_0_0",
+      "name": "y18n",
+      "version": "4.0.0",
+      "purl": "pkg:npm/y18n@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nanoid-2_1_0",
+      "name": "nanoid",
+      "version": "2.1.0",
+      "purl": "pkg:npm/nanoid@2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "immer-8_0_0",
+      "name": "immer",
+      "version": "8.0.0",
+      "purl": "pkg:npm/immer@8.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "browserslist-4_16_0",
+      "name": "browserslist",
+      "version": "4.16.0",
+      "purl": "pkg:npm/browserslist@4.16.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "color-string-1_5_4",
+      "name": "color-string",
+      "version": "1.5.4",
+      "purl": "pkg:npm/color-string@1.5.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "dns-packet-1_3_1",
+      "name": "dns-packet",
+      "version": "1.3.1",
+      "purl": "pkg:npm/dns-packet@1.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "hosted-git-info-2_8_8",
+      "name": "hosted-git-info",
+      "version": "2.8.8",
+      "purl": "pkg:npm/hosted-git-info@2.8.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "normalize-url-4_5_0",
+      "name": "normalize-url",
+      "version": "4.5.0",
+      "purl": "pkg:npm/normalize-url@4.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "path-parse-1_0_6",
+      "name": "path-parse",
+      "version": "1.0.6",
+      "purl": "pkg:npm/path-parse@1.0.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tar-fs-2_1_0",
+      "name": "tar-fs",
+      "version": "2.1.0",
+      "purl": "pkg:npm/tar-fs@2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "decompress-4_2_0",
+      "name": "decompress",
+      "version": "4.2.0",
+      "purl": "pkg:npm/decompress@4.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "bl-4_0_3",
+      "name": "bl",
+      "version": "4.0.3",
+      "purl": "pkg:npm/bl@4.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "systeminformation-5_6_10",
+      "name": "systeminformation",
+      "version": "5.6.10",
+      "purl": "pkg:npm/systeminformation@5.6.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pacote-11_2_0",
+      "name": "pacote",
+      "version": "11.2.0",
+      "purl": "pkg:npm/pacote@11.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "kind-of-6_0_2",
+      "name": "kind-of",
+      "version": "6.0.2",
+      "purl": "pkg:npm/kind-of@6.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "yargs-15_0_0",
+      "name": "yargs",
+      "version": "15.0.0",
+      "purl": "pkg:npm/yargs@15.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "http-cache-semantics-4_0_0",
+      "name": "http-cache-semantics",
+      "version": "4.0.0",
+      "purl": "pkg:npm/http-cache-semantics@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-template-4_5_0",
+      "name": "lodash.template",
+      "version": "4.5.0",
+      "purl": "pkg:npm/lodash.template@4.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-mergewith-4_6_1",
+      "name": "lodash.mergewith",
+      "version": "4.6.1",
+      "purl": "pkg:npm/lodash.mergewith@4.6.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "set-value-2_0_0",
+      "name": "set-value",
+      "version": "2.0.0",
+      "purl": "pkg:npm/set-value@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mixin-deep-1_3_1",
+      "name": "mixin-deep",
+      "version": "1.3.1",
+      "purl": "pkg:npm/mixin-deep@1.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "merge-deep-3_0_2",
+      "name": "merge-deep",
+      "version": "3.0.2",
+      "purl": "pkg:npm/merge-deep@3.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cached-path-relative-1_0_1",
+      "name": "cached-path-relative",
+      "version": "1.0.1",
+      "purl": "pkg:npm/cached-path-relative@1.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "chart-js-2_9_3",
+      "name": "chart.js",
+      "version": "2.9.3",
+      "purl": "pkg:npm/chart.js@2.9.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "elliptic-6_5_3",
+      "name": "elliptic",
+      "version": "6.5.3",
+      "purl": "pkg:npm/elliptic@6.5.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "crypto-js-4_0_0",
+      "name": "crypto-js",
+      "version": "4.0.0",
+      "purl": "pkg:npm/crypto-js@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "xmldom-0_4_0",
+      "name": "xmldom",
+      "version": "0.4.0",
+      "purl": "pkg:npm/xmldom@0.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "trim-0_0_1",
+      "name": "trim",
+      "version": "0.0.1",
+      "purl": "pkg:npm/trim@0.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "marked-1_1_0",
+      "name": "marked",
+      "version": "1.1.0",
+      "purl": "pkg:npm/marked@1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "highlight-js-9_18_1",
+      "name": "highlight.js",
+      "version": "9.18.1",
+      "purl": "pkg:npm/highlight.js@9.18.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "decode-uri-component-0_2_0",
+      "name": "decode-uri-component",
+      "version": "0.2.0",
+      "purl": "pkg:npm/decode-uri-component@0.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "is-svg-4_2_1",
+      "name": "is-svg",
+      "version": "4.2.1",
+      "purl": "pkg:npm/is-svg@4.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ws-5_2_0",
+      "name": "ws",
+      "version": "5.2.0",
+      "purl": "pkg:npm/ws@5.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "engine-io-4_1_0",
+      "name": "engine.io",
+      "version": "4.1.0",
+      "purl": "pkg:npm/engine.io@4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "socket-io-2_4_0",
+      "name": "socket.io",
+      "version": "2.4.0",
+      "purl": "pkg:npm/socket.io@2.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "passport-0_4_0",
+      "name": "passport",
+      "version": "0.4.0",
+      "purl": "pkg:npm/passport@0.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonwebtoken-8_5_0",
+      "name": "jsonwebtoken",
+      "version": "8.5.0",
+      "purl": "pkg:npm/jsonwebtoken@8.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "bcrypt-3_0_7",
+      "name": "bcrypt",
+      "version": "3.0.7",
+      "purl": "pkg:npm/bcrypt@3.0.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node-sass-4_14_1",
+      "name": "node-sass",
+      "version": "4.14.1",
+      "purl": "pkg:npm/node-sass@4.14.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "webpack-bundle-analyzer-3_9_0",
+      "name": "webpack-bundle-analyzer",
+      "version": "3.9.0",
+      "purl": "pkg:npm/webpack-bundle-analyzer@3.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "dns-sync-0_2_0",
+      "name": "dns-sync",
+      "version": "0.2.0",
+      "purl": "pkg:npm/dns-sync@0.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sshpk-1_13_0",
+      "name": "sshpk",
+      "version": "1.13.0",
+      "purl": "pkg:npm/sshpk@1.13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tough-cookie-2_2_2",
+      "name": "tough-cookie",
+      "version": "2.2.2",
+      "purl": "pkg:npm/tough-cookie@2.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "js-yaml-3_13_0",
+      "name": "js-yaml",
+      "version": "3.13.0",
+      "purl": "pkg:npm/js-yaml@3.13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "form-data-2_1_4",
+      "name": "form-data",
+      "version": "2.1.4",
+      "purl": "pkg:npm/form-data@2.1.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mysql-2_18_0",
+      "name": "mysql",
+      "version": "2.18.0",
+      "purl": "pkg:npm/mysql@2.18.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pg-7_18_2",
+      "name": "pg",
+      "version": "7.18.2",
+      "purl": "pkg:npm/pg@7.18.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "redis-2_8_0",
+      "name": "redis",
+      "version": "2.8.0",
+      "purl": "pkg:npm/redis@2.8.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "connect-2_30_2",
+      "name": "connect",
+      "version": "2.30.2",
+      "purl": "pkg:npm/connect@2.30.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "qs-6_7_0",
+      "name": "qs",
+      "version": "6.7.0",
+      "purl": "pkg:npm/qs@6.7.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "body-parser-1_19_0",
+      "name": "body-parser",
+      "version": "1.19.0",
+      "purl": "pkg:npm/body-parser@1.19.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "send-0_17_1",
+      "name": "send",
+      "version": "0.17.1",
+      "purl": "pkg:npm/send@0.17.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mime-1_4_1",
+      "name": "mime",
+      "version": "1.4.1",
+      "purl": "pkg:npm/mime@1.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "moment-2_18_1",
+      "name": "moment",
+      "version": "2.18.1",
+      "purl": "pkg:npm/moment@2.18.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "validator-10_11_0",
+      "name": "validator",
+      "version": "10.11.0",
+      "purl": "pkg:npm/validator@10.11.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ejs-2_7_1",
+      "name": "ejs",
+      "version": "2.7.1",
+      "purl": "pkg:npm/ejs@2.7.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pug-2_0_4",
+      "name": "pug",
+      "version": "2.0.4",
+      "purl": "pkg:npm/pug@2.0.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nunjucks-3_2_0",
+      "name": "nunjucks",
+      "version": "3.2.0",
+      "purl": "pkg:npm/nunjucks@3.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "growl-1_10_0",
+      "name": "growl",
+      "version": "1.10.0",
+      "purl": "pkg:npm/growl@1.10.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mocha-5_2_0",
+      "name": "mocha",
+      "version": "5.2.0",
+      "purl": "pkg:npm/mocha@5.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "braces-2_3_1",
+      "name": "braces",
+      "version": "2.3.1",
+      "purl": "pkg:npm/braces@2.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "micromatch-3_1_0",
+      "name": "micromatch",
+      "version": "3.1.0",
+      "purl": "pkg:npm/micromatch@3.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "acorn-5_7_3",
+      "name": "acorn",
+      "version": "5.7.3",
+      "purl": "pkg:npm/acorn@5.7.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsdom-9_12_0",
+      "name": "jsdom",
+      "version": "9.12.0",
+      "purl": "pkg:npm/jsdom@9.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cheerio-0_22_0",
+      "name": "cheerio",
+      "version": "0.22.0",
+      "purl": "pkg:npm/cheerio@0.22.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "parse-url-5_0_1",
+      "name": "parse-url",
+      "version": "5.0.1",
+      "purl": "pkg:npm/parse-url@5.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "simple-git-1_131_0",
+      "name": "simple-git",
+      "version": "1.131.0",
+      "purl": "pkg:npm/simple-git@1.131.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pac-proxy-agent-4_1_0",
+      "name": "pac-proxy-agent",
+      "version": "4.1.0",
+      "purl": "pkg:npm/pac-proxy-agent@4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "proxy-agent-4_0_0",
+      "name": "proxy-agent",
+      "version": "4.0.0",
+      "purl": "pkg:npm/proxy-agent@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "socks-proxy-agent-5_0_0",
+      "name": "socks-proxy-agent",
+      "version": "5.0.0",
+      "purl": "pkg:npm/socks-proxy-agent@5.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "http-proxy-agent-4_0_0",
+      "name": "http-proxy-agent",
+      "version": "4.0.0",
+      "purl": "pkg:npm/http-proxy-agent@4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "https-proxy-agent-5_0_0",
+      "name": "https-proxy-agent",
+      "version": "5.0.0",
+      "purl": "pkg:npm/https-proxy-agent@5.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-pick-4_4_0",
+      "name": "lodash.pick",
+      "version": "4.4.0",
+      "purl": "pkg:npm/lodash.pick@4.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-defaultsdeep-4_6_0",
+      "name": "lodash.defaultsdeep",
+      "version": "4.6.0",
+      "purl": "pkg:npm/lodash.defaultsdeep@4.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-merge-4_6_1",
+      "name": "lodash.merge",
+      "version": "4.6.1",
+      "purl": "pkg:npm/lodash.merge@4.6.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lodash-es-4_17_15",
+      "name": "lodash-es",
+      "version": "4.17.15",
+      "purl": "pkg:npm/lodash-es@4.17.15",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "backbone-1_3_3",
+      "name": "backbone",
+      "version": "1.3.3",
+      "purl": "pkg:npm/backbone@1.3.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "knockout-3_4_2",
+      "name": "knockout",
+      "version": "3.4.2",
+      "purl": "pkg:npm/knockout@3.4.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "react-dom-16_8_0",
+      "name": "react-dom",
+      "version": "16.8.0",
+      "purl": "pkg:npm/react-dom@16.8.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "react-16_8_0",
+      "name": "react",
+      "version": "16.8.0",
+      "purl": "pkg:npm/react@16.8.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "next-9_5_0",
+      "name": "next",
+      "version": "9.5.0",
+      "purl": "pkg:npm/next@9.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "gatsby-2_24_0",
+      "name": "gatsby",
+      "version": "2.24.0",
+      "purl": "pkg:npm/gatsby@2.24.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "electron-9_0_0",
+      "name": "electron",
+      "version": "9.0.0",
+      "purl": "pkg:npm/electron@9.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "puppeteer-1_20_0",
+      "name": "puppeteer",
+      "version": "1.20.0",
+      "purl": "pkg:npm/puppeteer@1.20.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "superagent-5_2_2",
+      "name": "superagent",
+      "version": "5.2.2",
+      "purl": "pkg:npm/superagent@5.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "request-promise-4_2_2",
+      "name": "request-promise",
+      "version": "4.2.2",
+      "purl": "pkg:npm/request-promise@4.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node-fetch-2_6_0",
+      "name": "node-fetch",
+      "version": "2.6.0",
+      "purl": "pkg:npm/node-fetch@2.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "isomorphic-fetch-2_2_1",
+      "name": "isomorphic-fetch",
+      "version": "2.2.1",
+      "purl": "pkg:npm/isomorphic-fetch@2.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "download-7_1_0",
+      "name": "download",
+      "version": "7.1.0",
+      "purl": "pkg:npm/download@7.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "decompress-tar-4_1_0",
+      "name": "decompress-tar",
+      "version": "4.1.0",
+      "purl": "pkg:npm/decompress-tar@4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "unzipper-0_8_14",
+      "name": "unzipper",
+      "version": "0.8.14",
+      "purl": "pkg:npm/unzipper@0.8.14",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "adm-zip-0_4_11",
+      "name": "adm-zip",
+      "version": "0.4.11",
+      "purl": "pkg:npm/adm-zip@0.4.11",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "fstream-1_0_12",
+      "name": "fstream",
+      "version": "1.0.12",
+      "purl": "pkg:npm/fstream@1.0.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "glob-7_1_4",
+      "name": "glob",
+      "version": "7.1.4",
+      "purl": "pkg:npm/glob@7.1.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "rimraf-2_6_3",
+      "name": "rimraf",
+      "version": "2.6.3",
+      "purl": "pkg:npm/rimraf@2.6.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mkdirp-0_5_1",
+      "name": "mkdirp",
+      "version": "0.5.1",
+      "purl": "pkg:npm/mkdirp@0.5.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jszip-3_2_2",
+      "name": "jszip",
+      "version": "3.2.2",
+      "purl": "pkg:npm/jszip@3.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "archiver-3_1_1",
+      "name": "archiver",
+      "version": "3.1.1",
+      "purl": "pkg:npm/archiver@3.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "serialize-to-js-1_1_1",
+      "name": "serialize-to-js",
+      "version": "1.1.1",
+      "purl": "pkg:npm/serialize-to-js@1.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "plist-3_0_1",
+      "name": "plist",
+      "version": "3.0.1",
+      "purl": "pkg:npm/plist@3.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "git-up-4_0_2",
+      "name": "git-up",
+      "version": "4.0.2",
+      "purl": "pkg:npm/git-up@4.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "git-parse-url-11_1_2",
+      "name": "git-parse-url",
+      "version": "11.1.2",
+      "purl": "pkg:npm/git-parse-url@11.1.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pac-resolver-5_0_0",
+      "name": "pac-resolver",
+      "version": "5.0.0",
+      "purl": "pkg:npm/pac-resolver@5.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "netmask-1_0_6",
+      "name": "netmask",
+      "version": "1.0.6",
+      "purl": "pkg:npm/netmask@1.0.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ip-0_3_0",
+      "name": "ip",
+      "version": "0.3.0",
+      "purl": "pkg:npm/ip@0.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "underscore-1_9_1",
+      "name": "underscore",
+      "version": "1.9.1",
+      "purl": "pkg:npm/underscore@1.9.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "vue-template-compiler-2_5_16",
+      "name": "vue-template-compiler",
+      "version": "2.5.16",
+      "purl": "pkg:npm/vue-template-compiler@2.5.16",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ember-source-3_12_0",
+      "name": "ember-source",
+      "version": "3.12.0",
+      "purl": "pkg:npm/ember-source@3.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cypress-4_12_0",
+      "name": "cypress",
+      "version": "4.12.0",
+      "purl": "pkg:npm/cypress@4.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nightmare-3_0_2",
+      "name": "nightmare",
+      "version": "3.0.2",
+      "purl": "pkg:npm/nightmare@3.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "needle-2_5_0",
+      "name": "needle",
+      "version": "2.5.0",
+      "purl": "pkg:npm/needle@2.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "urllib-2_36_0",
+      "name": "urllib",
+      "version": "2.36.0",
+      "purl": "pkg:npm/urllib@2.36.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "requestretry-4_1_0",
+      "name": "requestretry",
+      "version": "4.1.0",
+      "purl": "pkg:npm/requestretry@4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cross-fetch-2_2_3",
+      "name": "cross-fetch",
+      "version": "2.2.3",
+      "purl": "pkg:npm/cross-fetch@2.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "whatwg-fetch-2_0_4",
+      "name": "whatwg-fetch",
+      "version": "2.0.4",
+      "purl": "pkg:npm/whatwg-fetch@2.0.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tar-stream-2_1_3",
+      "name": "tar-stream",
+      "version": "2.1.3",
+      "purl": "pkg:npm/tar-stream@2.1.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "yauzl-2_9_1",
+      "name": "yauzl",
+      "version": "2.9.1",
+      "purl": "pkg:npm/yauzl@2.9.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "merge-1_2_0",
+      "name": "merge",
+      "version": "1.2.0",
+      "purl": "pkg:npm/merge@1.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "extend-3_0_1",
+      "name": "extend",
+      "version": "3.0.1",
+      "purl": "pkg:npm/extend@3.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "just-extend-1_0_0",
+      "name": "just-extend",
+      "version": "1.0.0",
+      "purl": "pkg:npm/just-extend@1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "assign-deep-0_4_5",
+      "name": "assign-deep",
+      "version": "0.4.5",
+      "purl": "pkg:npm/assign-deep@0.4.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "deep-extend-0_5_1",
+      "name": "deep-extend",
+      "version": "0.5.1",
+      "purl": "pkg:npm/deep-extend@0.5.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "handlebars-4_1_0",
+      "name": "handlebars",
+      "version": "4.1.0",
+      "purl": "pkg:npm/handlebars@4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "serialize-javascript-2_1_1",
+      "name": "serialize-javascript",
+      "version": "2.1.1",
+      "purl": "pkg:npm/serialize-javascript@2.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "xml2js-0_4_23",
+      "name": "xml2js",
+      "version": "0.4.23",
+      "purl": "pkg:npm/xml2js@0.4.23",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "protobufjs-6_11_2",
+      "name": "protobufjs",
+      "version": "6.11.2",
+      "purl": "pkg:npm/protobufjs@6.11.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tar-6_1_0",
+      "name": "tar",
+      "version": "6.1.0",
+      "purl": "pkg:npm/tar@6.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "glob-parent-5_1_0",
+      "name": "glob-parent",
+      "version": "5.1.0",
+      "purl": "pkg:npm/glob-parent@5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "json5-2_1_0",
+      "name": "json5",
+      "version": "2.1.0",
+      "purl": "pkg:npm/json5@2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "yargs-parser-18_1_1",
+      "name": "yargs-parser",
+      "version": "18.1.1",
+      "purl": "pkg:npm/yargs-parser@18.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "postcss-8_2_0",
+      "name": "postcss",
+      "version": "8.2.0",
+      "purl": "pkg:npm/postcss@8.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nth-check-2_0_0",
+      "name": "nth-check",
+      "version": "2.0.0",
+      "purl": "pkg:npm/nth-check@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "vm2-3_9_5",
+      "name": "vm2",
+      "version": "3.9.5",
+      "purl": "pkg:npm/vm2@3.9.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "trim-newlines-3_0_0",
+      "name": "trim-newlines",
+      "version": "3.0.0",
+      "purl": "pkg:npm/trim-newlines@3.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mustache-2_3_2",
+      "name": "mustache",
+      "version": "2.3.2",
+      "purl": "pkg:npm/mustache@2.3.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "underscore-string-3_3_4",
+      "name": "underscore.string",
+      "version": "3.3.4",
+      "purl": "pkg:npm/underscore.string@3.3.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sanitize-html-1_27_5",
+      "name": "sanitize-html",
+      "version": "1.27.5",
+      "purl": "pkg:npm/sanitize-html@1.27.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "karma-4_4_1",
+      "name": "karma",
+      "version": "4.4.1",
+      "purl": "pkg:npm/karma@4.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jquery-2_2_4",
+      "name": "jquery",
+      "version": "2.2.4",
+      "purl": "pkg:npm/jquery@2.2.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "angular-1_5_0",
+      "name": "angular",
+      "version": "1.5.0",
+      "purl": "pkg:npm/angular@1.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ms-2_0_0",
+      "name": "ms",
+      "version": "2.0.0",
+      "purl": "pkg:npm/ms@2.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cookie-0_4_0",
+      "name": "cookie",
+      "version": "0.4.0",
+      "purl": "pkg:npm/cookie@0.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "fresh-0_5_2",
+      "name": "fresh",
+      "version": "0.5.2",
+      "purl": "pkg:npm/fresh@0.5.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "negotiator-0_6_2",
+      "name": "negotiator",
+      "version": "0.6.2",
+      "purl": "pkg:npm/negotiator@0.6.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "serve-static-1_14_1",
+      "name": "serve-static",
+      "version": "1.14.1",
+      "purl": "pkg:npm/serve-static@1.14.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "connect-3_6_0",
+      "name": "connect",
+      "version": "3.6.0",
+      "purl": "pkg:npm/connect@3.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mysql2-1_7_0",
+      "name": "mysql2",
+      "version": "1.7.0",
+      "purl": "pkg:npm/mysql2@1.7.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sequelize-4_44_0",
+      "name": "sequelize",
+      "version": "4.44.0",
+      "purl": "pkg:npm/sequelize@4.44.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "knex-0_16_3",
+      "name": "knex",
+      "version": "0.16.3",
+      "purl": "pkg:npm/knex@0.16.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "objection-1_6_9",
+      "name": "objection",
+      "version": "1.6.9",
+      "purl": "pkg:npm/objection@1.6.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "typeorm-0_2_21",
+      "name": "typeorm",
+      "version": "0.2.21",
+      "purl": "pkg:npm/typeorm@0.2.21",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "prisma-2_12_0",
+      "name": "prisma",
+      "version": "2.12.0",
+      "purl": "pkg:npm/prisma@2.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-server-2_18_0",
+      "name": "apollo-server",
+      "version": "2.18.0",
+      "purl": "pkg:npm/apollo-server@2.18.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-14_7_0",
+      "name": "graphql",
+      "version": "14.7.0",
+      "purl": "pkg:npm/graphql@14.7.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "subscriptions-transport-ws-0_9_16",
+      "name": "subscriptions-transport-ws",
+      "version": "0.9.16",
+      "purl": "pkg:npm/subscriptions-transport-ws@0.9.16",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-client-2_6_10",
+      "name": "apollo-client",
+      "version": "2.6.10",
+      "purl": "pkg:npm/apollo-client@2.6.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-tools-4_0_8",
+      "name": "graphql-tools",
+      "version": "4.0.8",
+      "purl": "pkg:npm/graphql-tools@4.0.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "dataloader-1_4_0",
+      "name": "dataloader",
+      "version": "1.4.0",
+      "purl": "pkg:npm/dataloader@1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-playground-html-1_6_12",
+      "name": "graphql-playground-html",
+      "version": "1.6.12",
+      "purl": "pkg:npm/graphql-playground-html@1.6.12",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-server-express-2_18_0",
+      "name": "apollo-server-express",
+      "version": "2.18.0",
+      "purl": "pkg:npm/apollo-server-express@2.18.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-extensions-0_12_4",
+      "name": "graphql-extensions",
+      "version": "0.12.4",
+      "purl": "pkg:npm/graphql-extensions@0.12.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-engine-reporting-1_8_0",
+      "name": "apollo-engine-reporting",
+      "version": "1.8.0",
+      "purl": "pkg:npm/apollo-engine-reporting@1.8.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-tracing-0_11_1",
+      "name": "apollo-tracing",
+      "version": "0.11.1",
+      "purl": "pkg:npm/apollo-tracing@0.11.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-cache-control-0_11_1",
+      "name": "apollo-cache-control",
+      "version": "0.11.1",
+      "purl": "pkg:npm/apollo-cache-control@0.11.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-subscriptions-1_1_0",
+      "name": "graphql-subscriptions",
+      "version": "1.1.0",
+      "purl": "pkg:npm/graphql-subscriptions@1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-tag-2_10_4",
+      "name": "graphql-tag",
+      "version": "2.10.4",
+      "purl": "pkg:npm/graphql-tag@2.10.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-link-http-1_5_17",
+      "name": "apollo-link-http",
+      "version": "1.5.17",
+      "purl": "pkg:npm/apollo-link-http@1.5.17",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-link-1_2_14",
+      "name": "apollo-link",
+      "version": "1.2.14",
+      "purl": "pkg:npm/apollo-link@1.2.14",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-utilities-1_3_4",
+      "name": "apollo-utilities",
+      "version": "1.3.4",
+      "purl": "pkg:npm/apollo-utilities@1.3.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "zen-observable-0_8_15",
+      "name": "zen-observable",
+      "version": "0.8.15",
+      "purl": "pkg:npm/zen-observable@0.8.15",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "subscriptions-transport-ws-0_9_18",
+      "name": "subscriptions-transport-ws",
+      "version": "0.9.18",
+      "purl": "pkg:npm/subscriptions-transport-ws@0.9.18",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-upload-8_1_0",
+      "name": "graphql-upload",
+      "version": "8.1.0",
+      "purl": "pkg:npm/graphql-upload@8.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-server-core-2_18_0",
+      "name": "apollo-server-core",
+      "version": "2.18.0",
+      "purl": "pkg:npm/apollo-server-core@2.18.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-server-types-0_6_0",
+      "name": "apollo-server-types",
+      "version": "0.6.0",
+      "purl": "pkg:npm/apollo-server-types@0.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-server-env-2_4_5",
+      "name": "apollo-server-env",
+      "version": "2.4.5",
+      "purl": "pkg:npm/apollo-server-env@2.4.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-reporting-protobuf-0_6_2",
+      "name": "apollo-reporting-protobuf",
+      "version": "0.6.2",
+      "purl": "pkg:npm/apollo-reporting-protobuf@0.6.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "apollo-graphql-0_4_0",
+      "name": "apollo-graphql",
+      "version": "0.4.0",
+      "purl": "pkg:npm/apollo-graphql@0.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "atapollo-gateway-0_21_0",
+      "name": "@apollo/gateway",
+      "version": "0.21.0",
+      "purl": "pkg:npm/%40apollo%2Fgateway@0.21.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "atapollo-federation-0_20_0",
+      "name": "@apollo/federation",
+      "version": "0.20.0",
+      "purl": "pkg:npm/%40apollo%2Ffederation@0.20.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "atgraphql-tools-schema-6_2_0",
+      "name": "@graphql-tools/schema",
+      "version": "6.2.0",
+      "purl": "pkg:npm/%40graphql-tools%2Fschema@6.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "atgraphql-tools-utils-6_2_0",
+      "name": "@graphql-tools/utils",
+      "version": "6.2.0",
+      "purl": "pkg:npm/%40graphql-tools%2Futils@6.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-middleware-4_0_2",
+      "name": "graphql-middleware",
+      "version": "4.0.2",
+      "purl": "pkg:npm/graphql-middleware@4.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-shield-7_3_0",
+      "name": "graphql-shield",
+      "version": "7.3.0",
+      "purl": "pkg:npm/graphql-shield@7.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nexus-0_26_0",
+      "name": "nexus",
+      "version": "0.26.0",
+      "purl": "pkg:npm/nexus@0.26.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-mesh-0_2_0",
+      "name": "graphql-mesh",
+      "version": "0.2.0",
+      "purl": "pkg:npm/graphql-mesh@0.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-codegen-1_17_8",
+      "name": "graphql-codegen",
+      "version": "1.17.8",
+      "purl": "pkg:npm/graphql-codegen@1.17.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-cli-4_1_0",
+      "name": "graphql-cli",
+      "version": "4.1.0",
+      "purl": "pkg:npm/graphql-cli@4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-config-3_0_3",
+      "name": "graphql-config",
+      "version": "3.0.3",
+      "purl": "pkg:npm/graphql-config@3.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-import-1_0_2",
+      "name": "graphql-import",
+      "version": "1.0.2",
+      "purl": "pkg:npm/graphql-import@1.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-import-node-0_0_4",
+      "name": "graphql-import-node",
+      "version": "0.0.4",
+      "purl": "pkg:npm/graphql-import-node@0.0.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-toolkit-0_7_5",
+      "name": "graphql-toolkit",
+      "version": "0.7.5",
+      "purl": "pkg:npm/graphql-toolkit@0.7.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-binding-2_5_2",
+      "name": "graphql-binding",
+      "version": "2.5.2",
+      "purl": "pkg:npm/graphql-binding@2.5.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-tools-fork-9_0_1",
+      "name": "graphql-tools-fork",
+      "version": "9.0.1",
+      "purl": "pkg:npm/graphql-tools-fork@9.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-scalars-1_4_1",
+      "name": "graphql-scalars",
+      "version": "1.4.1",
+      "purl": "pkg:npm/graphql-scalars@1.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-depth-limit-1_1_0",
+      "name": "graphql-depth-limit",
+      "version": "1.1.0",
+      "purl": "pkg:npm/graphql-depth-limit@1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-rate-limit-1_2_0",
+      "name": "graphql-rate-limit",
+      "version": "1.2.0",
+      "purl": "pkg:npm/graphql-rate-limit@1.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-constraint-directive-2_1_0",
+      "name": "graphql-constraint-directive",
+      "version": "2.1.0",
+      "purl": "pkg:npm/graphql-constraint-directive@2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-validation-complexity-0_4_0",
+      "name": "graphql-validation-complexity",
+      "version": "0.4.0",
+      "purl": "pkg:npm/graphql-validation-complexity@0.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-disable-introspection-1_1_0",
+      "name": "graphql-disable-introspection",
+      "version": "1.1.0",
+      "purl": "pkg:npm/graphql-disable-introspection@1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-disable-field-suggestions-1_0_0",
+      "name": "graphql-disable-field-suggestions",
+      "version": "1.0.0",
+      "purl": "pkg:npm/graphql-disable-field-suggestions@1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-cost-analysis-1_0_0",
+      "name": "graphql-cost-analysis",
+      "version": "1.0.0",
+      "purl": "pkg:npm/graphql-cost-analysis@1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-query-complexity-0_7_0",
+      "name": "graphql-query-complexity",
+      "version": "0.7.0",
+      "purl": "pkg:npm/graphql-query-complexity@0.7.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-query-whitelist-1_0_0",
+      "name": "graphql-query-whitelist",
+      "version": "1.0.0",
+      "purl": "pkg:npm/graphql-query-whitelist@1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "graphql-depth-limit-1_1_0-v2",
+      "name": "graphql-depth-limit",
+      "version": "1.1.0",
+      "purl": "pkg:npm/graphql-depth-limit@1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "lodash-4_17_20",
+        "minimist-0_0_8",
+        "minimist-1_2_0",
+        "axios-0_21_0",
+        "axios-0_19_2",
+        "handlebars-4_0_5",
+        "serialize-javascript-1_4_0",
+        "xml2js-0_4_19",
+        "ua-parser-js-0_7_28",
+        "node-forge-0_9_1",
+        "protobufjs-6_10_0",
+        "tar-4_4_2",
+        "glob-parent-5_1_1",
+        "json5-2_0_0",
+        "ini-1_3_5",
+        "yargs-parser-13_1_1",
+        "dot-prop-4_2_0",
+        "shelljs-0_8_3",
+        "async-2_6_3",
+        "underscore-1_12_0",
+        "jquery-1_12_4",
+        "jquery-3_4_0",
+        "angular-1_5_11",
+        "follow-redirects-1_13_3",
+        "got-9_6_0",
+        "vm2-3_9_3",
+        "mongoose-5_13_8",
+        "multer-1_4_2",
+        "express-4_17_1",
+        "debug-2_6_8",
+        "hoek-4_2_0",
+        "hawk-6_0_2",
+        "request-2_81_0",
+        "event-stream-3_3_5",
+        "pac-resolver-4_2_0",
+        "ip-1_1_5",
+        "netmask-2_0_0",
+        "postcss-7_0_35",
+        "nth-check-1_0_2",
+        "ansi-regex-5_0_0",
+        "ssri-6_0_1",
+        "y18n-4_0_0",
+        "nanoid-2_1_0",
+        "immer-8_0_0",
+        "browserslist-4_16_0",
+        "color-string-1_5_4",
+        "dns-packet-1_3_1",
+        "hosted-git-info-2_8_8",
+        "normalize-url-4_5_0",
+        "path-parse-1_0_6",
+        "tar-fs-2_1_0",
+        "decompress-4_2_0",
+        "bl-4_0_3",
+        "systeminformation-5_6_10",
+        "pacote-11_2_0",
+        "kind-of-6_0_2",
+        "yargs-15_0_0",
+        "http-cache-semantics-4_0_0",
+        "lodash-template-4_5_0",
+        "lodash-mergewith-4_6_1",
+        "set-value-2_0_0",
+        "mixin-deep-1_3_1",
+        "merge-deep-3_0_2",
+        "cached-path-relative-1_0_1",
+        "chart-js-2_9_3",
+        "elliptic-6_5_3",
+        "crypto-js-4_0_0",
+        "xmldom-0_4_0",
+        "trim-0_0_1",
+        "marked-1_1_0",
+        "highlight-js-9_18_1",
+        "decode-uri-component-0_2_0",
+        "is-svg-4_2_1",
+        "ws-5_2_0",
+        "engine-io-4_1_0",
+        "socket-io-2_4_0",
+        "passport-0_4_0",
+        "jsonwebtoken-8_5_0",
+        "bcrypt-3_0_7",
+        "node-sass-4_14_1",
+        "webpack-bundle-analyzer-3_9_0",
+        "dns-sync-0_2_0",
+        "sshpk-1_13_0",
+        "tough-cookie-2_2_2",
+        "js-yaml-3_13_0",
+        "form-data-2_1_4",
+        "mysql-2_18_0",
+        "pg-7_18_2",
+        "redis-2_8_0",
+        "connect-2_30_2",
+        "qs-6_7_0",
+        "body-parser-1_19_0",
+        "send-0_17_1",
+        "mime-1_4_1",
+        "moment-2_18_1",
+        "validator-10_11_0",
+        "ejs-2_7_1",
+        "pug-2_0_4",
+        "nunjucks-3_2_0",
+        "growl-1_10_0",
+        "mocha-5_2_0",
+        "braces-2_3_1",
+        "micromatch-3_1_0",
+        "acorn-5_7_3",
+        "jsdom-9_12_0",
+        "cheerio-0_22_0",
+        "parse-url-5_0_1",
+        "simple-git-1_131_0",
+        "pac-proxy-agent-4_1_0",
+        "proxy-agent-4_0_0",
+        "socks-proxy-agent-5_0_0",
+        "http-proxy-agent-4_0_0",
+        "https-proxy-agent-5_0_0",
+        "lodash-pick-4_4_0",
+        "lodash-defaultsdeep-4_6_0",
+        "lodash-merge-4_6_1",
+        "lodash-es-4_17_15",
+        "backbone-1_3_3",
+        "knockout-3_4_2",
+        "react-dom-16_8_0",
+        "react-16_8_0",
+        "next-9_5_0",
+        "gatsby-2_24_0",
+        "electron-9_0_0",
+        "puppeteer-1_20_0",
+        "superagent-5_2_2",
+        "request-promise-4_2_2",
+        "node-fetch-2_6_0",
+        "isomorphic-fetch-2_2_1",
+        "download-7_1_0",
+        "decompress-tar-4_1_0",
+        "unzipper-0_8_14",
+        "adm-zip-0_4_11",
+        "fstream-1_0_12",
+        "glob-7_1_4",
+        "rimraf-2_6_3",
+        "mkdirp-0_5_1",
+        "jszip-3_2_2",
+        "archiver-3_1_1",
+        "serialize-to-js-1_1_1",
+        "plist-3_0_1",
+        "git-up-4_0_2",
+        "git-parse-url-11_1_2",
+        "pac-resolver-5_0_0",
+        "netmask-1_0_6",
+        "ip-0_3_0",
+        "underscore-1_9_1",
+        "vue-template-compiler-2_5_16",
+        "ember-source-3_12_0",
+        "cypress-4_12_0",
+        "nightmare-3_0_2",
+        "needle-2_5_0",
+        "urllib-2_36_0",
+        "requestretry-4_1_0",
+        "cross-fetch-2_2_3",
+        "whatwg-fetch-2_0_4",
+        "tar-stream-2_1_3",
+        "yauzl-2_9_1",
+        "merge-1_2_0",
+        "extend-3_0_1",
+        "just-extend-1_0_0",
+        "assign-deep-0_4_5",
+        "deep-extend-0_5_1",
+        "handlebars-4_1_0",
+        "serialize-javascript-2_1_1",
+        "xml2js-0_4_23",
+        "protobufjs-6_11_2",
+        "tar-6_1_0",
+        "glob-parent-5_1_0",
+        "json5-2_1_0",
+        "yargs-parser-18_1_1",
+        "postcss-8_2_0",
+        "nth-check-2_0_0",
+        "vm2-3_9_5",
+        "trim-newlines-3_0_0",
+        "mustache-2_3_2",
+        "underscore-string-3_3_4",
+        "sanitize-html-1_27_5",
+        "karma-4_4_1",
+        "jquery-2_2_4",
+        "angular-1_5_0",
+        "ms-2_0_0",
+        "cookie-0_4_0",
+        "fresh-0_5_2",
+        "negotiator-0_6_2",
+        "serve-static-1_14_1",
+        "connect-3_6_0",
+        "mysql2-1_7_0",
+        "sequelize-4_44_0",
+        "knex-0_16_3",
+        "objection-1_6_9",
+        "typeorm-0_2_21",
+        "prisma-2_12_0",
+        "apollo-server-2_18_0",
+        "graphql-14_7_0",
+        "subscriptions-transport-ws-0_9_16",
+        "apollo-client-2_6_10",
+        "graphql-tools-4_0_8",
+        "dataloader-1_4_0",
+        "graphql-playground-html-1_6_12",
+        "apollo-server-express-2_18_0",
+        "graphql-extensions-0_12_4",
+        "apollo-engine-reporting-1_8_0",
+        "apollo-tracing-0_11_1",
+        "apollo-cache-control-0_11_1",
+        "graphql-subscriptions-1_1_0",
+        "graphql-tag-2_10_4",
+        "apollo-link-http-1_5_17",
+        "apollo-link-1_2_14",
+        "apollo-utilities-1_3_4",
+        "zen-observable-0_8_15",
+        "subscriptions-transport-ws-0_9_18",
+        "graphql-upload-8_1_0",
+        "apollo-server-core-2_18_0",
+        "apollo-server-types-0_6_0",
+        "apollo-server-env-2_4_5",
+        "apollo-reporting-protobuf-0_6_2",
+        "apollo-graphql-0_4_0",
+        "atapollo-gateway-0_21_0",
+        "atapollo-federation-0_20_0",
+        "atgraphql-tools-schema-6_2_0",
+        "atgraphql-tools-utils-6_2_0",
+        "graphql-middleware-4_0_2",
+        "graphql-shield-7_3_0",
+        "nexus-0_26_0",
+        "graphql-mesh-0_2_0",
+        "graphql-codegen-1_17_8",
+        "graphql-cli-4_1_0",
+        "graphql-config-3_0_3",
+        "graphql-import-1_0_2",
+        "graphql-import-node-0_0_4",
+        "graphql-toolkit-0_7_5",
+        "graphql-binding-2_5_2",
+        "graphql-tools-fork-9_0_1",
+        "graphql-scalars-1_4_1",
+        "graphql-depth-limit-1_1_0",
+        "graphql-rate-limit-1_2_0",
+        "graphql-constraint-directive-2_1_0",
+        "graphql-validation-complexity-0_4_0",
+        "graphql-disable-introspection-1_1_0",
+        "graphql-disable-field-suggestions-1_0_0",
+        "graphql-cost-analysis-1_0_0",
+        "graphql-query-complexity-0_7_0",
+        "graphql-query-whitelist-1_0_0",
+        "graphql-depth-limit-1_1_0-v2"
+      ]
+    }
+  ]
+}
