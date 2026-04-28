@@ -1,6 +1,6 @@
 # Demo SBOMs for Snyk SBOM monitor
 
-This folder holds **CycloneDX 1.4** JSON files used to try **[Snyk SBOM monitor](https://github.com/snyk/cli/blob/main/help/cli-commands/sbom-monitor.md)**—continuous monitoring of open source dependencies **from an SBOM** (no application source required).
+This folder holds **CycloneDX 1.4** JSON files used to try **[Snyk SBOM monitor]**—continuous monitoring of open source dependencies **from an SBOM** (no application source required).
 
 The package versions are **intentionally outdated** so findings show up clearly in demos. **Do not treat these as production baselines.**
 
@@ -29,7 +29,6 @@ The package versions are **intentionally outdated** so findings show up clearly 
 2. For `sbom monitor`, the CLI must be at least **v1.1297.0** (see Snyk’s SBOM monitor docs).
 3. **Authenticate** (pick one):
    - Interactive: `snyk auth`
-   - CI / token: set `SNYK_TOKEN` per [Configure the Snyk CLI](https://docs.snyk.io/snyk-cli/configure-the-snyk-cli).
 4. Your Snyk **organization** id or slug (`--org=...`). SBOM monitor availability follows your Snyk plan and product settings (see official docs).
 
 ## Run SBOM monitor (`--experimental`)
